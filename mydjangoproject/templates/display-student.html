@@ -1,0 +1,31 @@
+<html>
+<body>
+    <table border="1" style="width:50%;">
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Mobile</th>
+            <th>Email</th>
+            <th>Address</th>
+            <th>Action</th>
+        </tr>
+
+        {% for i in mydata %}
+        <tr>
+            <td>{{ i.id }}</td>
+            <td>{{ i.name }}</td>
+            <td>{{ i.mobile }}</td>
+            <td>{{ i.email }}</td>
+            <td>{{ i.address }}</td>
+            <td>
+                
+                <a href="/delete-student/{{ i.id }}/"
+                     onclick="return confirm('Are you sure?')">
+                    Delete
+                </a>
+        </tr>
+        {% endfor %}
+
+    </table>
+</body>
+</html>

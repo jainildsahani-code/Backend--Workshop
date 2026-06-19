@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    {% include 'menu.html' %}
+    <h1>  Result page </h1>
+
+   <form method='post' action='/result'>
+    {% csrf_token %}
+    NO1:<input type='number' min='1' max='100' name='num1' required autocomplete='off'/>
+    NO2:<input type='number' min='1' max='100' name='num2' required autocomplete='off'/>
+    NO3:<input type='number' min='1' max='100' name='num3' required autocomplete='off'/>
+    <input type='submit'/>
+
+
+   </form>
+</body>
+</html>
